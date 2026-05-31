@@ -1,3 +1,4 @@
-<Solution>
-  <Project Path="C# Course/C# Course.csproj" />
+<?xml version="1.0" encoding="utf-8"?>
+<Solution Version="0.1">
+  <Project Path="C# Course.csproj" />
 </Solution>
